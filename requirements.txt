@@ -1,0 +1,6 @@
+pyspark==3.5.7
+graphframes-py==0.12.3
+pandas
+matplotlib
+setuptools
+typing_extensions

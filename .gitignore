@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+logs/
+*.docx
+*.pdf
+
+data/*.gz
+data/*.parquet/
